@@ -2,4 +2,4 @@
 
 ***
 * Our Users
-* [Schema](LIS2407FinalProject/pirates.xsd)
+* [Schema](https://github.com/mollyherring/LIS2407FinalProject/blob/master/pirates.xsd)
