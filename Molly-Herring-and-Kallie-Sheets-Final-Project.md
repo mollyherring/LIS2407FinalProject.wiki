@@ -2,4 +2,4 @@
 
 ***
 * Our Users
-* Schema
+* [Schema](LIS2407FinalProject/pirates.xsd)
