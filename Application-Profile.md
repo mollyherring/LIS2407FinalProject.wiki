@@ -22,7 +22,7 @@
 
 | Element Label|Element Name        |Input Guidelines|Examples|
 |--------------|--------------------|----------------|--------|
-|Dublin Core   |Coverage            |Give the date range or specific period which the content of the material covers. Date range should be formated "start year-end year." Specific Period should be formatted: Period Name; start=year; end=year"|*1700-1800 *Golden Age of Piracy; start=1650; end=1730 *Great Depression; start=1929; end=1939|
+|Dublin Core   |Coverage            |Give the date range or specific period which the content of the material covers. Date range should be formated "start year-end year." Specific Period should be formatted: Period Name; start=year; end=year"|*1700-1800 *Golden Age of Piracy; start=1650; end=1730       *Great Depression; start=1929; end=1939|
 |Dublin Core   |Relation            |                |        |
 |Dublin Core   |Date                |                |        |
 |Dublin Core   |Language            |                |        |
