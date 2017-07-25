@@ -1,1 +1,2 @@
-blah blah
+The idea for our "greater" collection was one that centers around how history is portrayed in popular culture, with this specific collection focused on Black Sails as an example. Due to this idea of a larger collection, the audience that we focused on are those who are interested in the way history is seen in modern times, those who want to learn about the history of pirates, and researchers interested in how history (in this collection’s case the Golden Age of Piracy) is represented in popular culture. However, because we used the lense of Black Sails, fans of the show or of Treasure Island are also potential groups of researchers.
+
