@@ -1,4 +1,7 @@
-## Table of Contents
+##Molly Herring and Kallie Sheets Final Project
+
+***
+### Table of Contents
 
 ***
 * [Introduction and Collection Overview](https://github.com/mollyherring/LIS2407FinalProject/blob/master/README.md)
