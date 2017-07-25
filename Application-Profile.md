@@ -16,9 +16,9 @@
 |PB Core       |Identifier          |Identifier  |Required             |Not Repeatable|                      |                                           
 |PB Core       |Title               |Title       |Required             |Not Repeatable|                      |                                            
 |PB Core       |Description         |Description |Required             |Not Repeatable|                      |                                           
-|Pirates       |Pirate Name         |N/A         |Required if available|Repeatable    |                      |
+|Pirates       |Pirate Name         |N/A         |Required if available|Repeatable    |Local Vocabulary      |
 |Pirates       |Appears In          |N/A         |Required if available|Repeatable    |                      |              
-|Pirates       |Cultural Reference  |N/A         |Required             |Repeatable    |                      |
+|Pirates       |Cultural Reference  |N/A         |Required             |Repeatable    |Local Vocabulary      |
 
 | Element Label|Element Name        |Input Guidelines|Examples|
 |--------------|--------------------|----------------|--------|
