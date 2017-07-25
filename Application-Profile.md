@@ -39,5 +39,5 @@
 |PB Core       |Title               |Create a title describing the object in the collection. If the object is a book or printed work, use the title that it has been given.|*Treasure Island *Pirate Coins *Black Sails: The Complete First Season|                                         
 |PB Core       |Description         |Use free-form text or a narrative to report general notes, abstracts, or summaries about the intellectual content of an asset.|*Shows modern portrayal of historical islands and the people who inhabited them *Discusses the life of piracy from the 1700s until the mid 1800s|                                          
 |Pirates       |Pirate Name         |Include the names of the pirates that are connected to the object using pirate moniker (if applicable), first name, then last name.|*Anne Bonny *Long John Silver *Blackbeard Edward Teach|
-|Pirates       |Appears In          |Describe the main work the object is a part of.|*Photo taken from Britannica Encyclopedia *Map taken from World Atlas|           
+|Pirates       |Source              |Describe the main work the object is a part of.|*Photo taken from Britannica Encyclopedia *Map taken from World Atlas|           
 |Pirates       |Cultural Reference  |Include if the object is in reference to historical pirates or pirates in pop culture.|*Historical *Pop Culture|
