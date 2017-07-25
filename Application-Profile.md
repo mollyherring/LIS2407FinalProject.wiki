@@ -20,5 +20,24 @@
 |Pirates       |Appears In          |N/A         |Required if available|Repeatable    |                      |              
 |Pirates       |Cultural Reference  |N/A         |Required             |Repeatable    |                      |
 
-| Element Label|Element Name        |Mapped to DC|Obligation           |Occurrence    |Vocab/Encoding Scheme |
-|--------------|--------------------|------------|---------------------|--------------|----------------------|
+| Element Label|Element Name        |Input Guidelines|Examples|
+|--------------|--------------------|----------------|--------|
+|Dublin Core   |Coverage            
+|Dublin Core   |Relation            |                |        |
+|Dublin Core   |Date                |                |        |
+|Dublin Core   |Language            |                |        |
+|Dublin Core   |Rights              |                |        |                       
+|Dublin Core   |Subject             |                |        |                
+|MODS          |Name                |                |        |                  
+|MODS          |Type of Resource    |                |        |                           
+|MODS          |Genre               |                |        |                        
+|MODS          |Physical Description|                |        |                      
+|MODS          |Note                |                |        |   
+|PB Core       |Audience Level      |                |        |
+|PB Core       |Audience Rating     |                |        |   
+|PB Core       |Identifier          |                |        |                                          
+|PB Core       |Title               |                |        |                                         
+|PB Core       |Description         |                |        |                                          
+|Pirates       |Pirate Name         |                |        |
+|Pirates       |Appears In          |                |        |           
+|Pirates       |Cultural Reference  |                |        |
