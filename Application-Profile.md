@@ -1,4 +1,4 @@
-| Element Label|Element Name        |Mapped to DC|Obligation           |Occurrence    |Vocab/Encoding Scheme |
+| Element Label|Element Name        |Mapped to DC|Obligation           |Occurrence    |Vocab/Encoding Scheme ||
 |--------------|--------------------|------------|---------------------|--------------|----------------------|
 |Dublin Core   |Coverage            |Coverage    |Required             |Not Repeatable|Period                |
 |Dublin Core   |Relation            |Relation    |Required             |Repeatable    |                      | 
