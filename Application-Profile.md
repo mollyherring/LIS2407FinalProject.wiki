@@ -26,8 +26,7 @@
 |Dublin Core   |Relation            |Use the appropriate "type" qualifier (i.e. "References", "isReferencedBy", etc.) to identify, if applicable, other objects in the collection or characters, historical figures, or historical events included in other resources which are related to the object being described.|*General History of the Pyrates *Black Sails Season 1 *Historical figures from the Golden Age of Piracy *Characters from and plot of Treasure Island|
 |Dublin Core   |Date                |Give the year, or year range, which the object was created or published. If known, include month and date.|*1715 *1650-1730 *2017-7-24|
 |Dublin Core   |Language            |Gve the language, or languages, the object was created in.|*eng *ger *fre|
-|Dublin Core   |Rights              |Always give the copyright information exactly as in the
-example.|This item has been made available for use in research, teaching, and private study. Researchers are responsible for using these materials in accordance with Title 17 of the United States Code and any other applicable statutes.|                       
+|Dublin Core   |Rights |Always give the copyright information exactly as in the example.|This item has been made available for use in research, teaching, and private study. Researchers are responsible for using these materials in accordance with Title 17 of the United States Code and any other applicable statutes.|                       
 |Dublin Core   |Subject             |Terms must be taken from Library of Congress Subject Headings|*Caribbean Area--Maps--Early works to 1800 *Pirates|                
 |MODS          |Name                |List the creator of the item in the collection. They should be listed as first name then last name.|*Joel Baer *Jack Rackham|                  
 |MODS          |Type of Resource    |Describes the characteristics and general type of content of the item.|*Text *Moving Image|                           
