@@ -13,7 +13,7 @@
 |MODS          |Note                |N/A         |Not Required         |Not Repeatable|                      |   
 |PB Core       |Audience Level      |Audience    |Required if available|Not Repeatable|PBCORE audiencelevel  | 
 |PB Core       |Audience Rating     |N/A         |Not Required         |Not Repeatable|TV Parental Guidelines|   
-|PB Core       |Identifier          |Identifier  |Required             |Not Repeatable|                      |                                           
+|PB Core       |Identifier          |Identifier  |Required             |Not Repeatable|Local Identifier      |                                           
 |PB Core       |Title               |Title       |Required             |Not Repeatable|                      |                                            
 |PB Core       |Description         |Description |Required             |Not Repeatable|                      |                                           
 |Pirates       |Pirate Name         |N/A         |Required if available|Repeatable    |Local Vocabulary      |
