@@ -1,1 +1,12 @@
-b
+## Table of Contents
+
+***
+* [Introduction and Collection Overview](https://github.com/mollyherring/LIS2407FinalProject/blob/master/README.md)
+* Our Usera
+* [Schema](https://github.com/mollyherring/LIS2407FinalProject/blob/master/pirates.xsd)
+* Schema Considerations
+* Application Profile
+* Functional Requirements 
+* Overview of Controlled Vocabularies and Encoding Schemes
+* Sample Records
+* Sample Records Crosswalked to Dublin Core
