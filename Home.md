@@ -2,7 +2,7 @@
 
 ***
 * [Introduction and Collection Overview](https://github.com/mollyherring/LIS2407FinalProject/blob/master/README.md)
-* Our Usera
+* [Our Users](https://github.com/mollyherring/LIS2407FinalProject/wiki/Our-Users)
 * [Schema](https://github.com/mollyherring/LIS2407FinalProject/blob/master/pirates.xsd)
 * Schema Considerations
 * Application Profile
