@@ -1,7 +1,7 @@
 ## Table of Contents
 
 ***
-* Introduction and Collection Overview
+* [Introduction and Collection Overview](https://github.com/mollyherring/LIS2407FinalProject/ReadMe.md)
 * Our Usera
 * [Schema](https://github.com/mollyherring/LIS2407FinalProject/blob/master/pirates.xsd)
 * Schema Considerations
