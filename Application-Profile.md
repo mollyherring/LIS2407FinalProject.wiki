@@ -19,3 +19,6 @@
 |Pirates       |Pirate Name         |N/A         |Required if available|Repeatable    |                      |
 |Pirates       |Appears In          |N/A         |Required if available|Repeatable    |                      |              
 |Pirates       |Cultural Reference  |N/A         |Required             |Repeatable    |                      |
+
+| Element Label|Element Name        |Mapped to DC|Obligation           |Occurrence    |Vocab/Encoding Scheme |
+|--------------|--------------------|------------|---------------------|--------------|----------------------|
