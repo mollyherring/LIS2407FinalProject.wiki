@@ -1,4 +1,4 @@
-| Element Label|Element Name        |Mapped to DC|Obligation           |Occurrence    |Vocab/Encoding Scheme ||
+| Element Label|Element Name        |Mapped to DC|Obligation           |Occurrence    |Vocab/Encoding Scheme |
 |--------------|--------------------|------------|---------------------|--------------|----------------------|
 |Dublin Core   |Coverage            |Coverage    |Required             |Not Repeatable|Period                |
 |Dublin Core   |Relation            |Relation    |Required             |Repeatable    |                      | 
@@ -22,7 +22,7 @@
 
 | Element Label|Element Name        |Input Guidelines|Examples|
 |--------------|--------------------|----------------|--------|
-|Dublin Core   |Coverage            
+|Dublin Core   |Coverage            |Give the date range or specific period which the content of the material covers. Date range should be formated "start year-end year." Specific Period should be formatted: Period Name; start=year; end=year"|
 |Dublin Core   |Relation            |                |        |
 |Dublin Core   |Date                |                |        |
 |Dublin Core   |Language            |                |        |
