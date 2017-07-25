@@ -4,7 +4,7 @@
 * [Introduction and Collection Overview](https://github.com/mollyherring/LIS2407FinalProject/blob/master/README.md)
 * [Our Users](https://github.com/mollyherring/LIS2407FinalProject/wiki/Our-Users)
 * [Schema](https://github.com/mollyherring/LIS2407FinalProject/blob/master/pirates.xsd)
-* Schema Considerations
+* [Schema Considerations](https://github.com/mollyherring/LIS2407FinalProject/wiki/Schema-Considerations)
 * [Application Profile](https://github.com/mollyherring/LIS2407FinalProject/wiki/Application-Profile)
 * Functional Requirements 
 * [Overview of Controlled Vocabularies and Encoding Schemes](https://github.com/mollyherring/LIS2407FinalProject/wiki/Overview-of-Controlled-Vocabularies-and-Encoding-Schemes)
