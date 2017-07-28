@@ -17,4 +17,7 @@
    *[Black Sails: The Complete First Season](https://github.com/mollyherring/LIS2407FinalProject/blob/master/BlackSailsSeason1.xml)
 
    *[Map of the West Indies](https://github.com/mollyherring/LIS2407FinalProject/blob/master/MapoftheWestIndies.xml)
+
+   *[Anne Bonney](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Anne%20Bonney.xml)
+
 * Sample Records Crosswalked to Dublin Core
