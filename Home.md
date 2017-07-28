@@ -16,6 +16,8 @@
 
    *[Black Sails: The Complete First Season](https://github.com/mollyherring/LIS2407FinalProject/blob/master/BlackSailsSeason1.xml)
 
+   *[Articles exhibited against Lord Archibald Hamilston](https://github.com/mollyherring/LIS2407FinalProject/blob/master/ArticlesagainstLordHamilton.xml)
+
    *[Map of the West Indies](https://github.com/mollyherring/LIS2407FinalProject/blob/master/MapoftheWestIndies.xml)
 
    *[Black Sails Season 2](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Black%20Sails%20Season%202.xml)
