@@ -19,6 +19,8 @@
    *[Articles exhibited against Lord Archibald Hamilston](https://github.com/mollyherring/LIS2407FinalProject/blob/master/ArticlesagainstLordHamilton.xml)
 
    *[Map of the West Indies](https://github.com/mollyherring/LIS2407FinalProject/blob/master/MapoftheWestIndies.xml)
+    
+   *[Captain Charles Vane print](https://github.com/mollyherring/LIS2407FinalProject/blob/master/CaptainCharlesVane.xml)
 
    *[Black Sails Season 2](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Black%20Sails%20Season%202.xml)
 
