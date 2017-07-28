@@ -22,6 +22,8 @@
     
    *[Captain Charles Vane print](https://github.com/mollyherring/LIS2407FinalProject/blob/master/CaptainCharlesVane.xml)
 
+   *[Black Sails: The Complete Third Season](https://github.com/mollyherring/LIS2407FinalProject/blob/master/BlackSailsSeason3.xml)
+
    *[Black Sails Season 2](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Black%20Sails%20Season%202.xml)
 
    *[Jolly Roger Flag](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Jolly%20Roger%20Flag.xml)
