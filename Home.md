@@ -18,6 +18,18 @@
 
    *[Map of the West Indies](https://github.com/mollyherring/LIS2407FinalProject/blob/master/MapoftheWestIndies.xml)
 
+   *[Black Sails Season 2](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Black%20Sails%20Season%202.xml)
+
+   *[Jolly Roger Flag](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Jolly%20Roger%20Flag.xml)
+
+   *[British Piracy in the Golden Age](https://github.com/mollyherring/LIS2407FinalProject/blob/master/British%20Piracy%20in%20the%20Golden%20Age.xml)
+
+   *[Golden Age of Pyrates](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Golden%20Age%20of%20Pyrates.xml)
+
    *[Anne Bonney](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Anne%20Bonney.xml)
+
+   *[Coins](https://github.com/mollyherring/LIS2407FinalProject/blob/master/Coins.xml)
+
+   *[The Tryals of Captain Jack Rackham](https://github.com/mollyherring/LIS2407FinalProject/blob/master/The%20Tryals%20of%20Captain%20Jack%20Rackham.xml)
 
 * Sample Records Crosswalked to Dublin Core
