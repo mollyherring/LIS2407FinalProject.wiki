@@ -26,7 +26,7 @@
 
 | Element Label      |Element Name               |Input Guidelines                        |Examples                 |
 |--------------------|---------------------------|----------------------------------------|-------------------------|
-|Coverage            |dc:coverage                |Give the date range or specific period which the content of the material covers. Date range should be formated "start year-end year." Specific Period should be formatted: Period Name; start=year; end=year"|<dc:coverage xsi:type="dcterms:Period">Golden Age of Piracy; start=1650; end=1730</dc:coverage>|
+|Coverage            |dc:coverage                |Give the date range or specific period which the content of the material covers. Date range should be formated "start year-end year." Specific Period should be formatted: Period Name; start=year; end=year"         |<dc:coverage xsi:type="dcterms:Period">Golden Age of Piracy; start=1650; end=1730</dc:coverage>|
 |Relation            |dc:relation                |
 |Date                |dc:date                    |
 |Language            |dc:language                |
